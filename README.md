@@ -23,6 +23,7 @@
 ### 3D
 - [Texture Lab](https://www.texturelab.xyz/)
 - [3Dpresso](https://3dpresso.ai/)
+- [Seele AI](https://www.seeles.ai/3d-generator)
 
 ### Animations
 
